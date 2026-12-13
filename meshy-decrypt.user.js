@@ -3,6 +3,8 @@
 // @namespace    http://tampermonkey.net/
 // @version      2.2
 // @description  Intercept and decrypt Meshy GLB files
+// @downloadURL  https://raw.githubusercontent.com/youssef02/meshy2glb/main/meshy-decrypt.user.js
+// @updateURL    https://raw.githubusercontent.com/youssef02/meshy2glb/main/meshy-decrypt.user.js
 // @author       Youssef02
 // @match        https://*.meshy.ai/*
 // @run-at       document-start
